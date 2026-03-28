@@ -1,16 +1,45 @@
-## Hi there 👋
+<h1 align="center">Deepak Verma</h1>
+<h3 align="center">🚀 AI SaaS Builder for Indian Businesses</h3>
 
-<!--
-**jasonlee477-arch/jasonlee477-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💡 What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧾 AquaBill – AI GST Billing Software  
+- 🏥 AquaClinic – Clinic Management System  
+- 🍔 Smart POS System  
+- 🤖 AI Voice Agent Platform  
+
+---
+
+## 🚀 Live Products
+
+🔗 AquaBill: https://aquaclinic-production.up.railway.app 
+🔗 AquaClinic: https://aquabill-production.up.railway.app
+🔗 POS System: https://hungryhop-pos-production.up.railway.app
+
+
+---
+
+## 🛠 Tech Stack
+
+Node.js • Express • MongoDB • Socket.IO • Railway • AI APIs  
+
+---
+
+## 📈 Mission
+
+Helping Indian businesses go digital with powerful and affordable software 🇮🇳  
+
+---
+
+## 📫 Contact
+
+📧 jasonlee477@gmail.com  
+📱 WhatsApp: 7006962007  
+
+---
+
+## ⚡ Status
+
+Building, shipping, improving — every single day.
